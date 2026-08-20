@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "RetroByte";
+  src: url("/fonts/retro_byte.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roster";
+  src: url("/fonts/roster_personal_use.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-background: #efe8e0;
+  --color-foreground: #000000;
+  --color-navy: #2b5ca6;
+  --color-sky: #92c3dd;
+  --color-lavender: #e7a0cc;
+  --color-magenta: #e84797;
+  --color-green: #65a30d;
+  --color-yellow: #eab308;
+  --color-red: #dc2626;
+
+  --shadow-retro: 4px 4px 0px 0px #000000;
+  --shadow-retro-lg: 8px 8px 0px 0px #000000;
+  --shadow-retro-xl: 12px 12px 0px 0px #000000;
+
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+  --font-retro: "RetroByte", monospace;
+  --font-roster: "Roster", serif;
+}

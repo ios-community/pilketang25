@@ -1,0 +1,29 @@
+{
+  "name": "pilketang25-monorepo",
+  "version": "2.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "db:generate": "bun --filter @pilketang/db db:generate",
+    "db:migrate": "bun --filter @pilketang/db db:migrate",
+    "db:push": "bun --filter @pilketang/db db:push",
+    "db:seed": "bun --filter @pilketang/db db:seed",
+    "db:studio": "bun --filter @pilketang/db db:studio",
+    "lint": "turbo run lint",
+    "lint:fix": "biome check --write .",
+    "format": "biome format --write .",
+    "check": "biome check .",
+    "test": "turbo run test",
+    "test:coverage": "turbo run test:coverage"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.0",
+    "typescript": "^7.0.2",
+    "@biomejs/biome": "2.1.1"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022"],
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "preserve",
+    "paths": {
+      "@pilketang/db": ["./packages/db/src"],
+      "@pilketang/ui": ["./packages/ui/src"],
+      "api": ["./apps/api/src"]
+    }
+  },
+  "exclude": ["node_modules", "dist", ".next", "**/node_modules/**"]
+}

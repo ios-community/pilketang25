@@ -1,0 +1,31 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "build": "bun build src/index.ts --outdir dist",
+    "start": "bun run dist/index.js",
+    "test": "bun test",
+    "test:coverage": "bun test --coverage",
+    "lint": "biome check src"
+  },
+  "dependencies": {
+    "elysia": "^1.2.0",
+    "@elysiajs/cors": "^1.2.0",
+    "@elysiajs/jwt": "^1.2.0",
+    "@elysiajs/eden": "^1.2.0",
+    "@elysiajs/openapi": "^1.2.0",
+    "elysia-rate-limit": "^1.0.0",
+    "google-auth-library": "^9.0.0",
+    "uuid": "^10.0.0",
+    "@pilketang/db": "workspace:*",
+    "drizzle-orm": "^0.44.0"
+  },
+  "devDependencies": {
+    "bun-types": "latest",
+    "typescript": "^7.0.2",
+    "@types/uuid": "^10.0.0"
+  }
+}
